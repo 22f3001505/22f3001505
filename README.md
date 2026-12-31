@@ -1,8 +1,23 @@
 # Jaya Ram Reddy
 
-I build backend services and applied AI tools in Python. I’m based in Visakhapatnam, India, and open to remote or hybrid engineering internships.
+**Creator of UNEL** · Backend and applied AI engineer
+
+I build programming languages, backend services and applied AI tools in Python. I’m based in Visakhapatnam, India, and open to remote or hybrid engineering internships.
 
 [Portfolio](https://www.jayaramreddy.space/) · [Résumé](https://www.jayaramreddy.space/assets/jaya-ram-reddy-resume.pdf) · [Internships](https://www.jayaramreddy.space/#experience) · [LinkedIn](https://www.linkedin.com/in/jaya-ram-reddy-4a509325a/)
+
+## UNEL · Run a program in English
+
+I created **UNEL (Universal Natural English Language)** so people can write programs as English sentences. I built the parser, interpreter and bytecode compiler in Python. Three dialects share one syntax tree, which the interpreter evaluates directly or the compiler translates into instructions for a virtual machine.
+
+```text
+Set greeting to "Hello from UNEL".
+If greeting is not "":
+    Display greeting.
+End if.
+```
+
+[Run this example in the playground](https://unel-playground.vercel.app/playground?example=greeting) · [Read about UNEL](https://www.jayaramreddy.space/#unel-project)
 
 ## [Domesly](https://github.com/22f3001505/Dual-Interface-Agentic-Service-API-MCP-Domesly) · One calendar, two interfaces
 

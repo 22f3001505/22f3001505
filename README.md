@@ -4,9 +4,9 @@ Backend and applied AI engineer in Visakhapatnam, India. I build programming lan
 
 [Portfolio](https://www.jayaramreddy.space/) · [Experience](https://www.jayaramreddy.space/#experience) · [One-page résumé](https://www.jayaramreddy.space/assets/jaya-ram-reddy-resume.pdf) · [LinkedIn](https://www.linkedin.com/in/jaya-ram-reddy-4a509325a/)
 
-## Run a program in English
+## [UNEL](https://github.com/22f3001505/UNEL) · Run a program in English
 
-I created **UNEL** in Python. Three dialects share a syntax tree that can run through a tree-walking interpreter or compile to bytecode.
+I built **Universal Natural English Language** in Python. Three English dialects share a syntax tree. A tree-walker evaluates it directly, or a compiler translates it into bytecode for a virtual machine.
 
 ```text
 Set greeting to "Hello from UNEL".
@@ -15,7 +15,7 @@ If greeting is not "":
 End if.
 ```
 
-[Run this example](https://unel-playground.vercel.app/playground?example=greeting) · [Follow the bytecode](https://www.jayaramreddy.space/work/unel/) · [Read the scope fix](https://www.jayaramreddy.space/assets/evidence/unel-scope.diff.txt) · [Run six checks on both engines](https://www.jayaramreddy.space/assets/evidence/unel-checks.py.txt)
+[Run this example](https://unel-playground.vercel.app/playground?example=greeting) · [Explore the showcase](https://github.com/22f3001505/UNEL) · [Follow the bytecode](https://github.com/22f3001505/UNEL/blob/main/docs/execution.md) · [Compare 18 checks](https://github.com/22f3001505/UNEL/blob/main/docs/checks.md) · [See benchmark results](https://github.com/22f3001505/UNEL/blob/main/docs/benchmark.md)
 
 ## Projects you can inspect
 
